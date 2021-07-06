@@ -46,7 +46,7 @@ This is the current list of Independent Publisher connector team members:
 
 * Ahmad Najjar (Infoworker)
 * April Dunnam (Microsoft)
-* Daniel Laskewitz (Sogeto)
+* Daniel Laskewitz (Sogeti)
 * Fausto Capellan Jr (Vecaent)
 * Natalie Pienkowska (Microsoft)
 * Paul Culmsee (Seven Sigma)
