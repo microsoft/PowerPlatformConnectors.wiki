@@ -4,7 +4,6 @@
 - Booking
 - Confluence
 - ConnectWise
-- Etsy
 - NetSuite
 - Quickbooks
 - Splunk
