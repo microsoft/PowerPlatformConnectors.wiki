@@ -5,6 +5,7 @@
 - Confluence
 - ConnectWise
 - NetSuite
+- Okta
 - Quickbooks
 - Splunk
 - Telegram
