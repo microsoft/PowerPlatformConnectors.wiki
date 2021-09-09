@@ -4,8 +4,12 @@
 - Booking
 - Confluence
 - ConnectWise
+- GroupMe
+- Heartland Retail
 - NetSuite
 - Okta
+- Pandora API
 - Quickbooks
 - Splunk
 - Telegram
+- Zoom
