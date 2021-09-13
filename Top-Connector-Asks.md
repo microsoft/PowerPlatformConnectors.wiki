@@ -4,7 +4,6 @@
 - Booking
 - Confluence
 - ConnectWise
-- GroupMe
 - Heartland Retail
 - NetSuite
 - Okta
