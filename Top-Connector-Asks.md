@@ -11,4 +11,3 @@
 - Quickbooks
 - Splunk
 - Telegram
-- Zoom
