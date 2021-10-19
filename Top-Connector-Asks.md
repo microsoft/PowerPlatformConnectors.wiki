@@ -2,7 +2,6 @@
 
 - Autotask
 - Booking
-- Confluence
 - ConnectWise
 - Heartland Retail
 - NetSuite
