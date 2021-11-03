@@ -4,9 +4,12 @@
 - Booking
 - ConnectWise
 - Heartland Retail
+- Monday.com
 - NetSuite
 - Okta
 - Pandora API
+- Quickbase
 - Quickbooks
 - Splunk
+- Syspro
 - Telegram
