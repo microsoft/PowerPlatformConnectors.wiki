@@ -13,3 +13,4 @@
 - Splunk
 - Syspro
 - Telegram
+- WeChat
