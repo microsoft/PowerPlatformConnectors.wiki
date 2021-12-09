@@ -9,8 +9,6 @@
 - Okta
 - Pandora API
 - Quickbase
-- Quickbooks
-- Splunk
 - Syspro
 - Telegram
 - Webex Teams
