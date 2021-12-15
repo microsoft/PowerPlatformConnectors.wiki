@@ -8,7 +8,6 @@
 - NetSuite
 - Okta
 - Pandora API
-- Quickbase
 - Syspro
 - Telegram
 - Webex Teams
