@@ -42,12 +42,13 @@ This is the current list of Independent Publisher connector team members:
 
 ### Independent Publisher Contributors 2021
 
-### Project Coordinator Group Members 2021
+### Project Coordinator Group Members 2021-2022
 
 * Ahmad Najjar (Infoworker)
 * April Dunnam (Microsoft)
 * Daniel Laskewitz (Sogeti)
 * Fausto Capellan Jr (Vecaent)
 * Natalie Pienkowska (Microsoft)
+* Nirmal Kumar 
 * Paul Culmsee (Seven Sigma)
 * Rebekka Aalbers (Macaw)
