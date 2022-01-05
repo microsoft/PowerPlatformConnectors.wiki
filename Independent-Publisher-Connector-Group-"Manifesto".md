@@ -8,7 +8,7 @@ This document represents the "manifesto" for this group and anybody contributing
 
 ## Independent Publisher Connector General Rules
 
-To ensure the initiative is successful, we have established a set of definitions and general rules. All Ind
+To ensure the initiative is successful, we have established a set of definitions and general rules.
 1.	**Independent Publisher connectors** are the GitHub repositories, the source code of projects, documentation, videos, and official blog posts. 
 
 2.	**Independent Publisher connector contents** are the articles, videos, samples, etc. produced and shared by the community for the community.
