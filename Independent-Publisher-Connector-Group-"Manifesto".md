@@ -36,15 +36,9 @@ There are few rules members of the community must adhere to in order to be a par
 9.	A member of the Project Coordinator Group who is not a Microsoft employee or a Microsoft MVP is required to sign an NDA (Non-Disclosure Agreement) with Microsoft.
 10.	Project Coordinator Group membership will be reviewed on a yearly basis. Membership renewals are subject to regular contributions, active involvement, and following all the rules outlined in this manifesto.
 
-## Group Members
-This is the current list of Independent Publisher connector team members: 
-### Independent Publishers 2021
-
-### Independent Publisher Contributors 2021
-
 ### Project Coordinator Group Members 2021-2022
 
-* Ahmad Najjar (Infoworker)
+* Ahmad Najjar (Avanade)
 * April Dunnam (Microsoft)
 * Daniel Laskewitz (Sogeti)
 * Fausto Capellan Jr (Vecaent)
