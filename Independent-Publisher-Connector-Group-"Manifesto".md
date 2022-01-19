@@ -46,3 +46,4 @@ There are few rules members of the community must adhere to in order to be a par
 * Nirmal Kumar 
 * Paul Culmsee (Seven Sigma)
 * Rebekka Aalbers (Macaw)
+* Troy Taylor (Hitachi)
