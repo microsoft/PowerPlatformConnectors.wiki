@@ -9,6 +9,8 @@
 - NetSuite
 - Okta
 - Pandora API
+- Qualtrics
+- Quickbooks
 - Syspro
 - Telegram
 - Webex Teams
