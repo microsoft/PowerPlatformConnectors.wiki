@@ -6,7 +6,6 @@
 - Autotask
 - ConnectWise
 - Heartland Retail
-- Monday.com
 - NetSuite
 - Okta
 - Pandora API
