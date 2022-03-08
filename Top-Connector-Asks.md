@@ -13,6 +13,5 @@
 - Quickbooks
 - SAP Concur 
 - Syspro
-- Telegram
 - Webex Teams
 - WeChat
