@@ -1,17 +1,27 @@
 ## Looking to build a connector but don't know which one to build? Here are our top requests today:
 
+- Acuity Scheduling
 - ADP
 - Alteryx 
 - Apache Kafka
 - Autotask
+- BigCommerce
+- Commerce.js
 - ConnectWise
+- Easyship
+- EnquireLabs
+- Gladly
 - Heartland Retail
+- Klaviyo
 - NetSuite
 - Okta
 - Pandora API
+- Postscript
 - Qualtrics
 - Quickbooks
 - SAP Concur 
+- SMS Bump
+- Squarespace
 - Syspro
 - Webex Teams
 - WeChat
