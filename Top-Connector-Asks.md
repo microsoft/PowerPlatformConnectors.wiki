@@ -6,6 +6,7 @@
 - Apache Kafka
 - Autotask
 - BigCommerce
+- CarbonFootprint
 - Commerce.js
 - ConnectWise
 - Easyship
