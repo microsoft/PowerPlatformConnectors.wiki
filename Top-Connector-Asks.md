@@ -12,6 +12,7 @@
 - ConnectWise
 - ConvertKit
 - Easyship
+- electricityMap 
 - EnquireLabs
 - Facebook Workplace
 - Gladly
