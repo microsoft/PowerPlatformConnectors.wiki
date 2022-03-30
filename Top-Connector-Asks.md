@@ -7,17 +7,22 @@
 - Autotask
 - BigCommerce
 - CarbonFootprint
+- CloudConvert
 - Commerce.js
 - ConnectWise
+- ConvertKit
 - Easyship
 - EnquireLabs
 - Facebook Workplace
 - Gladly
 - Heartland Retail
+- Kartra
+- Kajabi
 - Klaviyo
 - NetSuite
 - Okta
 - Pandora API
+- Podia
 - Postscript
 - Qualtrics
 - Quickbooks
@@ -25,5 +30,7 @@
 - SMS Bump
 - Squarespace
 - Syspro
+- Teachable
+- Thinkific
 - Webex Teams
 - WeChat
