@@ -4,13 +4,17 @@
 - ADP
 - Alteryx 
 - Apache Kafka
+- Appian
 - Autotask
 - BigCommerce
+- Bitrix24
+- Canva
 - CarbonFootprint
 - CloudConvert
 - Commerce.js
 - ConnectWise
 - ConvertKit
+- Createio
 - Easyship
 - electricityMap 
 - EnquireLabs
@@ -20,6 +24,7 @@
 - Kartra
 - Kajabi
 - Klaviyo
+- Mendix
 - NetSuite
 - Okta
 - Pandora API
