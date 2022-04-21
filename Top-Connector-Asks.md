@@ -8,7 +8,6 @@
 - Autotask
 - BigCommerce
 - Bitrix24
-- Canva
 - CarbonFootprint
 - CloudConvert
 - Commerce.js
