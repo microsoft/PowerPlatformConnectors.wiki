@@ -41,7 +41,7 @@
 - Webex Teams
 - WeChat
 
-To check out more APIs, please go to this link: 
+To check out more APIs, please go to these links:
 * [Blockchain](https://github.com/public-apis/public-apis#blockchain)
 * [Business](https://github.com/public-apis/public-apis#business)
 * [Development](https://github.com/public-apis/public-apis#development)
