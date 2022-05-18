@@ -40,3 +40,12 @@
 - Thinkific
 - Webex Teams
 - WeChat
+
+To check out more APIs, please go to this link: 
+* [Blockchain](https://github.com/public-apis/public-apis#blockchain)
+* [Business](https://github.com/public-apis/public-apis#business)
+* [Development](https://github.com/public-apis/public-apis#development)
+* [Documents and Productivity](https://github.com/public-apis/public-apis#documents--productivity)
+* [Environment](https://github.com/public-apis/public-apis#environment)
+* [Security](https://github.com/public-apis/public-apis#security)
+* [Text Analysis](https://github.com/public-apis/public-apis#text-analysis)
