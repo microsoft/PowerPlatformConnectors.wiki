@@ -14,6 +14,7 @@
 - ConnectWise
 - ConvertKit
 - Createio
+- Datadog
 - Easyship
 - electricityMap 
 - EnquireLabs
