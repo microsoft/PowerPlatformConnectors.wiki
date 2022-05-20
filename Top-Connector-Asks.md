@@ -40,6 +40,7 @@
 - Thinkific
 - Webex Teams
 - WeChat
+- Whatsapp
 
 To check out more APIs, please go to these links:
 * [Blockchain](https://github.com/public-apis/public-apis#blockchain)
