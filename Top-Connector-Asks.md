@@ -15,7 +15,6 @@
 - ConvertKit
 - Createio
 - Datadog
-- Easyship
 - electricityMap 
 - EnquireLabs
 - Facebook Workplace
