@@ -36,7 +36,21 @@ There are few rules members of the community must adhere to in order to be a par
 9.	A member of the Project Coordinator Group who is not a Microsoft employee or a Microsoft MVP is required to sign an NDA (Non-Disclosure Agreement) with Microsoft.
 10.	Project Coordinator Group membership will be reviewed on a yearly basis. Membership renewals are subject to regular contributions, active involvement, and following all the rules outlined in this manifesto.
 
-### Project Coordinator Group Members 2021-2022
+
+### Project Coordinator Group Members 2022
+
+* Ahmad Najjar (Avanade)
+* April Dunnam (Microsoft)
+* Daniel Laskewitz (Sogeti)
+* Fausto Capellan Jr (Vecaent)
+* Mitanshu Garg (Schlumberger)
+* Natalie Pienkowska (Microsoft)
+* Nirmal Kumar 
+* Paul Culmsee (Seven Sigma)
+* Rebekka Aalbers (Macaw)
+* Troy Taylor (Hitachi)
+
+### Project Coordinator Group Members 2021
 
 * Ahmad Najjar (Avanade)
 * April Dunnam (Microsoft)
