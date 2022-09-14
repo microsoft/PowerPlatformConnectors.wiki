@@ -2,6 +2,8 @@
 
 We highly recommend building connectors to services in your area or country. For example, we have Independent Publisher connectors for Schipol Airport and Finnish Railways. 
 
+Other Connectors: 
+
 - Acuity Scheduling
 - ADP
 - Alteryx 
