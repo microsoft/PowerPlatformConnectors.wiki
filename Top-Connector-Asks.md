@@ -1,5 +1,7 @@
 ## Looking to build a connector but don't know which one to build? Here are our top requests today:
 
+We highly recommend building connectors to services in your area or country. For example, we have Independent Publisher connectors for Schipol Airport and Finnish Railways. 
+
 - Acuity Scheduling
 - ADP
 - Alteryx 
